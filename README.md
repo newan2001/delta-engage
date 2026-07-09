@@ -100,6 +100,18 @@ The first run walks you through a short onboarding (it reads your site/docs to d
 - **An Apify API token** (BYOK) — used for LinkedIn and, by default, Reddit. [Create a free Apify account](https://www.apify.com?fpr=6od643) <sub>(referral link)</sub>, then copy your token from the [Integrations page](https://console.apify.com/account/integrations). `setup` can store it for you so scheduled runs inherit it.
 - *Optional:* a free Reddit "script" app (`REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET`) if you'd rather use Reddit's official API (free, richer engagement counts) instead of Apify for Reddit.
 
+### What `setup` changes on your machine
+
+So there are no surprises, `./setup`:
+- **Writes your `APIFY_API_TOKEN` into `~/.claude/settings.json`** (the `env` block) if you choose to store it, so scheduled runs inherit it. It's a secret on disk — standard for a personal BYO token; nothing is uploaded.
+- **Installs the `requests` Python package** (`pip install --user requests`) if it's missing.
+
+Nothing else is modified, and the token is never written into this repo or sent anywhere but Apify/Reddit.
+
+### Platform terms of service
+
+Automated access to Reddit and LinkedIn — even in this cookieless, human-posts-manually design — may conflict with those platforms' Terms of Service. The cookieless-only rule and manual posting are deliberate mitigations, but **you are responsible for ensuring your use complies with each platform's ToS and your local laws.**
+
 ---
 
 ## How it works
