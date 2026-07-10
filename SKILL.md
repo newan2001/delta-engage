@@ -130,13 +130,17 @@ resolve`). All working files below live under `RUNS/` so parallel projects never
 6. **Select:** `python3 scripts/select.py RUNS/ranked.json --n <opportunities_per_run> -o RUNS/top.json`
    — fills the **engage** bucket (buyers/KOLs) balanced across platforms, and reserves up to
    `--peer-n` (default 2) **partnership** picks so peers surface separately without crowding ICP.
-7. **Replies.** For each pick, write a **ready draft comment + the one-line angle** per
+7. **Replies.** For each pick, write a **comment seed + the one-line angle** per
    **[references/angles.md](references/angles.md)** — voice-matched (use `config.author_voice` if
-   set), platform-appropriate, no fabricated experience, no AI-slop tells. For **Reddit** picks,
-   apply **[references/reddit-safety.md](references/reddit-safety.md)**: default to no links / no
-   promo, respect the subreddit's rules + the 9:1 ratio, attach a per-pick ⚠️ Safety note, and if
-   `reddit_account_status` is `new`, prepend the one-time ramp reminder. Drafts are edited by the
-   human and posted manually — never verbatim, never automated.
+   set), platform-appropriate, no fabricated experience. **Then self-audit the draft and strip the
+   AI-slop tells** (em-dashes, "isn't-X-it's-Y" / "not just X but Y", balanced tricolons, summarizer
+   wrap-ups, throat-clearing) — **LinkedIn *and* Reddit block AI-polished comments inline**, so a
+   smooth draft gets flagged. Keep it 1–3 sentences, one concrete detail, a real opinion/question,
+   deliberately a little unpolished. For **Reddit** picks also apply
+   **[references/reddit-safety.md](references/reddit-safety.md)** (no links / no promo, subreddit
+   rules + 9:1 ratio, ⚠️ Safety note; ramp reminder if `reddit_account_status` is `new`). The seed
+   is something the **human rewrites in their own words and *types* in** — never pasted, never
+   automated.
 8. **Digest:** if any `peer_competitor` posts surfaced, first synthesize a short **competitor-intel**
    brief from them (who's posting · their positioning/offers/claims · gaps you could exploit) into
    `RUNS/intel.md` — intelligence, not outreach. Then
