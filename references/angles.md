@@ -6,15 +6,11 @@ For each selected post you produce **two things**:
 2. **The angle** — the one-line strategy behind it (why this works here), so the user understands
    the move and can adapt it.
 
-Think of the draft as a **seed the human rewrites in their own words and types in** — not a
-paste-ready paragraph. **Never auto-posted, never pasted verbatim.** This is now a hard requirement,
-not etiquette: **LinkedIn and Reddit run inline AI-content classifiers that block "AI-generated or
-AI-polished" comments as you post** (LinkedIn claims ~94% detection; it flags *style*, and pasting a
-block is a secondary tell). A smooth, balanced, em-dash-laden draft *will* get caught — and even if
-it slipped through, a pasted AI paragraph is low-trust engagement that defeats the point. So the
-draft's job is to hand over the **thinking** (the angle + one real point + a rough first-person
-opener); the human supplies the **voice** by retyping it. Shorter, rougher, and specific beats
-polished every time.
+This is a deliberate evolution from "direction only": the user wants an optimized reply in hand,
+not just a prompt to write one themselves. **But the draft is a starting point the human edits and
+posts manually from their own account — never auto-posted, never pasted verbatim.** That last part
+isn't just etiquette: on Reddit, identical/AI-sounding comments are an active ban vector (see
+[reddit-safety.md](reddit-safety.md)), so personalization is a safety requirement, not a nicety.
 
 ## The non-negotiables for every draft
 
@@ -23,20 +19,11 @@ polished every time.
   (a) draw on the user's **real** background if you have it (their voice profile / positioning —
   see below), or (b) write the reply as a sharp question or a generalizable observation that needs
   no personal claim. When in doubt, ask, don't assert.
-- **Sound human, not like AI — strip the tells (this is what gets flagged).** Before showing any
-  draft, self-audit it and remove every one of these; they're the exact signals the classifiers key
-  on:
-  - **Em-dashes (—).** Don't use them in the comment. Use a period or "and".
-  - **"Isn't X — it's Y" / "not just X, but Y" constructions.** The single strongest AI tell. Kill it.
-  - **Balanced tricolons / symmetry** ("data variance, edge cases, and people who didn't build it").
-  - **Summarizer wrap-up sentences** ("Those two things need completely different fixes.").
-  - **Throat-clearing openers** ("Great post!", "I completely agree", "This is spot on").
-  - **Interviewer-y AI phrasing** ("Curious where yours actually broke —").
-  - **Over-smooth, essay-perfect grammar.** Real comments have contractions, a fragment, one idea.
-
-  Then write the way a slightly-opinionated practitioner actually types: 1–3 sentences, one concrete
-  detail or number, a real opinion, a genuine question. If it reads like it could be a blog intro,
-  it's too polished — cut it down. **A little unpolished is the goal, not a flaw.**
+- **Sound human, not like AI.** Reddit (and increasingly LinkedIn) flag generic AI prose. Avoid the
+  tells: "Great post!", "I completely agree", em-dash-stuffed balance ("not just X, but Y"),
+  hedging throat-clearing, listicles where a sentence would do, and over-polished symmetry. Write
+  the way a real, slightly-opinionated practitioner types: specific, a little informal, one clear
+  point. Short and real beats long and smooth.
 - **Lead with value, not the product.** Most good replies never mention the user's product. Mention
   it only if it is genuinely the most helpful answer, and even then as a brief aside with
   disclosure — never a pitch. On Reddit this is also a hard ban-risk line (the ~10% rule).

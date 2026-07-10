@@ -2,10 +2,10 @@
 
 **{{COUNT}} opportunities** ({{SPREAD}}) · actionable in ~15 minutes
 
-> Each pick has a **comment seed** — the thinking, not a paste-and-go. **Rewrite it in your own
-> words and *type* it into the box; don't paste.** LinkedIn and Reddit now block AI-generated /
-> AI-polished comments inline, and pasting a block is itself a tell. Retyping in your voice is what
-> gets it posted — and it's better engagement anyway.
+> Each pick has a **draft reply** — a strong starting point, not a paste-and-go. **Edit it into your
+> own voice, then post manually from your own account.** Don't paste drafts verbatim (especially on
+> Reddit, where identical/AI-sounding comments get filtered) — a few tweaks make it yours and keep
+> you safe.
 
 ---
 

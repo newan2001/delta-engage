@@ -82,7 +82,7 @@ def render(top, angles, intel=""):
                  f"**Why it cleared the bar:** {why}  ",
                  f"**Angle{f' ({posture})' if posture else ''}:** {angle}  ",
                  "",  # blank line so the comment stands apart and is easy to spot/copy
-                 f"**Comment seed — rewrite in your words & type it in (don't paste):**  ",
+                 f"**Comment (edit before posting):**  ",
                  f"> {draft}  "]
         if watch:
             lines.append(f"> ⚠️ **Safety:** {watch}  ")
